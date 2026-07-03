@@ -1,4 +1,4 @@
-# 
+# Leve AI Fake News Detector scripts. Com extração de recursos e processamento em tempo real — otimizado para máximo desempenho.
 
 
 
